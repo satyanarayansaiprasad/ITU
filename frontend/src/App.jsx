@@ -51,6 +51,7 @@ import VerifyAffiliation from './Components/VerifyAffiliation';
 import InstructorRefereeCourse from './Components/InstructorRefereeCourse';
 import InstructorRefereeCourseManagement from './AdminPanel/Pages/InstructorRefereeCourseManagement';
 import NationalChampionshipRegistration from './Components/NationalChampionshipRegistration';
+import PwaInstallPrompt from './Components/PwaInstallPrompt';
 
 const App = () => {
   const location = useLocation();
@@ -121,6 +122,7 @@ const App = () => {
       </Routes>
 
       {!isDashboardRoute && <Footer />}
+      <PwaInstallPrompt />
       <ToastContainer position="top-right" autoClose={3000} />
     </>
   );

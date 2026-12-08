@@ -14,6 +14,8 @@ import {
 } from "lucide-react";
 import { GiBoxingGlove } from "react-icons/gi";
 import { FaGooglePlay, FaApple } from "react-icons/fa";
+import { Download } from "lucide-react";
+import { openPwaInstallModal } from "../utils/pwaManager";
 const allStates = [
   "Andhra Pradesh",
   "Arunachal Pradesh",
@@ -171,7 +173,7 @@ const Footer = () => {
           <div className="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
   <div className="text-center md:text-left mb-4 md:mb-0">
     <h2 className="text-lg font-semibold">Download Our App</h2>
-    <div className="flex justify-center md:justify-start mt-2">
+    <div className="flex flex-wrap justify-center md:justify-start gap-2.5 mt-2">
       <a
         href="https://play.google.com/store"
         target="_blank"
@@ -181,6 +183,14 @@ const Footer = () => {
         <FaGooglePlay className="mr-2" />
         <span>Google Play</span>
       </a>
+      <button
+        type="button"
+        onClick={() => openPwaInstallModal()}
+        className="flex items-center bg-orange-600 px-4 py-2 rounded-lg hover:bg-orange-500 text-white font-medium transition cursor-pointer"
+      >
+        <Download className="w-4 h-4 mr-2" />
+        <span>Install App (Android &amp; iOS)</span>
+      </button>
     </div>
     {/* <p className="text-sm font-semibold text-gray-400 mt-2">
       Get our app for a better experience.
