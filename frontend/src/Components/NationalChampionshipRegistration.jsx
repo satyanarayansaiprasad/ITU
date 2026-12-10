@@ -8,13 +8,13 @@ import { motion } from 'framer-motion';
 
 const NationalChampionshipRegistration = () => {
   const [isLoading, setIsLoading] = useState(true);
-  const registrationUrl = "https://www.dosportsglobal.com/event/9th-open-national-taekwondo-championship-2026-qptj";
+  const registrationUrl = "https://taekwondounion.sites.dosportsglobal.com/embed";
 
   // Safety timer to guarantee loading screen dismisses even if onLoad doesn't fire
   useEffect(() => {
     const timer = setTimeout(() => {
       setIsLoading(false);
-    }, 2500);
+    }, 2000);
 
     return () => clearTimeout(timer);
   }, []);
@@ -75,11 +75,14 @@ const NationalChampionshipRegistration = () => {
           )}
 
           {/* Embedded Registration Portal */}
-          <div className="w-full relative" style={{ height: '90vh', minHeight: '750px' }}>
+          <div className="w-full relative" style={{ height: '90vh', minHeight: '650px' }}>
             <iframe
               id="championship-iframe"
               src={registrationUrl}
               title="Register for National Championship"
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
               className="w-full h-full border-0 block"
               onLoad={() => setIsLoading(false)}
               allow="payment; camera; microphone; geolocation; fullscreen"
