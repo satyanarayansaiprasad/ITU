@@ -29,6 +29,200 @@
   ],
   "rewrites": [
     {
+      "source": "/_next/:path*",
+      "destination": "https://www.dosportsglobal.com/_next/:path*"
+    },
+    {
+      "source": "/_vercel/:path*",
+      "destination": "https://www.dosportsglobal.com/_vercel/:path*"
+    },
+    {
+      "source": "/dosports.png",
+      "destination": "https://www.dosportsglobal.com/dosports.png"
+    },
+    {
+      "source": "/api/public/:path*",
+      "destination": "https://www.dosportsglobal.com/api/public/:path*"
+    },
+    {
+      "source": "/api/auth/:path*",
+      "destination": "https://www.dosportsglobal.com/api/auth/:path*"
+    },
+    {
+      "source": "/api/association/:path*",
+      "destination": "https://www.dosportsglobal.com/api/association/:path*"
+    },
+    {
+      "source": "/api/individual/:path*",
+      "destination": "https://www.dosportsglobal.com/api/individual/:path*"
+    },
+    {
+      "source": "/api/verify/:path*",
+      "destination": "https://www.dosportsglobal.com/api/verify/:path*"
+    },
+    {
+      "source": "/api/broadcast",
+      "destination": "https://www.dosportsglobal.com/api/broadcast"
+    },
+    {
+      "source": "/api/help",
+      "destination": "https://www.dosportsglobal.com/api/help"
+    },
+    {
+      "source": "/api/locale",
+      "destination": "https://www.dosportsglobal.com/api/locale"
+    },
+    {
+      "source": "/event/:path*",
+      "destination": "https://www.dosportsglobal.com/event/:path*"
+    },
+    {
+      "source": "/events",
+      "destination": "https://www.dosportsglobal.com/events"
+    },
+    {
+      "source": "/events/:path*",
+      "destination": "https://www.dosportsglobal.com/events/:path*"
+    },
+    {
+      "source": "/create-association",
+      "destination": "https://www.dosportsglobal.com/create-association"
+    },
+    {
+      "source": "/create-association/:path*",
+      "destination": "https://www.dosportsglobal.com/create-association/:path*"
+    },
+    {
+      "source": "/form/:path*",
+      "destination": "https://www.dosportsglobal.com/form/:path*"
+    },
+    {
+      "source": "/individual",
+      "destination": "https://www.dosportsglobal.com/individual"
+    },
+    {
+      "source": "/individual/:path*",
+      "destination": "https://www.dosportsglobal.com/individual/:path*"
+    },
+    {
+      "source": "/association",
+      "destination": "https://www.dosportsglobal.com/association"
+    },
+    {
+      "source": "/association/:path*",
+      "destination": "https://www.dosportsglobal.com/association/:path*"
+    },
+    {
+      "source": "/associations/:path*",
+      "destination": "https://www.dosportsglobal.com/associations/:path*"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "https://www.dosportsglobal.com/dashboard"
+    },
+    {
+      "source": "/dashboard/:path*",
+      "destination": "https://www.dosportsglobal.com/dashboard/:path*"
+    },
+    {
+      "source": "/org/:path*",
+      "destination": "https://www.dosportsglobal.com/org/:path*"
+    },
+    {
+      "source": "/profile",
+      "destination": "https://www.dosportsglobal.com/profile"
+    },
+    {
+      "source": "/profile/:path*",
+      "destination": "https://www.dosportsglobal.com/profile/:path*"
+    },
+    {
+      "source": "/onboarding",
+      "destination": "https://www.dosportsglobal.com/onboarding"
+    },
+    {
+      "source": "/onboarding/:path*",
+      "destination": "https://www.dosportsglobal.com/onboarding/:path*"
+    },
+    {
+      "source": "/my-registrations",
+      "destination": "https://www.dosportsglobal.com/my-registrations"
+    },
+    {
+      "source": "/my-registrations/:path*",
+      "destination": "https://www.dosportsglobal.com/my-registrations/:path*"
+    },
+    {
+      "source": "/signup",
+      "destination": "https://www.dosportsglobal.com/signup"
+    },
+    {
+      "source": "/signup/:path*",
+      "destination": "https://www.dosportsglobal.com/signup/:path*"
+    },
+    {
+      "source": "/forgot-password",
+      "destination": "https://www.dosportsglobal.com/forgot-password"
+    },
+    {
+      "source": "/forgot-password/:path*",
+      "destination": "https://www.dosportsglobal.com/forgot-password/:path*"
+    },
+    {
+      "source": "/recovery",
+      "destination": "https://www.dosportsglobal.com/recovery"
+    },
+    {
+      "source": "/recovery/:path*",
+      "destination": "https://www.dosportsglobal.com/recovery/:path*"
+    },
+    {
+      "source": "/embed",
+      "destination": "https://taekwondounion.sites.dosportsglobal.com/embed"
+    },
+    {
+      "source": "/login",
+      "has": [
+        {
+          "type": "query",
+          "key": "next"
+        }
+      ],
+      "destination": "https://www.dosportsglobal.com/login"
+    },
+    {
+      "source": "/login",
+      "has": [
+        {
+          "type": "query",
+          "key": "_rsc"
+        }
+      ],
+      "destination": "https://www.dosportsglobal.com/login"
+    },
+    {
+      "source": "/login",
+      "has": [
+        {
+          "type": "header",
+          "key": "sec-fetch-dest",
+          "value": "iframe"
+        }
+      ],
+      "destination": "https://www.dosportsglobal.com/login"
+    },
+    {
+      "source": "/login",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "destination": "https://www.dosportsglobal.com/login"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

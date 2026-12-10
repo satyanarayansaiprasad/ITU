@@ -113,6 +113,9 @@ export const API_ENDPOINTS = {
   // Visitor Counter endpoints
   GET_VISITOR_COUNT: `${API_BASE_URL}/api/visitors/count`,
   RECORD_VISITOR: `${API_BASE_URL}/api/visitors/visit`,
+
+  // DO Sports Public Website JSON proxy
+  DOSPORTS_WEBSITE: `${API_BASE_URL}/api/dosports/website`,
 };
 
 // Helper function for upload URLs

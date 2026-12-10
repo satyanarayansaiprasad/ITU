@@ -171,6 +171,29 @@ app.use('/api/states', statesRoutes); // States and Districts routes (uses stati
 app.use('/api/visitors', require('./routes/visitorRoutes'));
 app.use('/api/visitor', require('./routes/visitorRoutes'));
 
+// Public proxy for DO Sports association website JSON (avoids SSL/CORS issues)
+app.get('/api/dosports/website', async (req, res) => {
+  const https = require('https');
+  const associationId = req.query.associationId || '7a1b9cf1-c3a6-4526-9778-027cfbb15ce2';
+  const targetUrl = `https://www.dosportsglobal.com/api/public/associations/${encodeURIComponent(associationId)}/website`;
+
+  https.get(targetUrl, { headers: { 'Accept': 'application/json', 'User-Agent': 'ITU-Portal/1.0' } }, (apiRes) => {
+    let rawData = '';
+    apiRes.on('data', (chunk) => { rawData += chunk; });
+    apiRes.on('end', () => {
+      try {
+        const parsed = JSON.parse(rawData);
+        res.status(apiRes.statusCode || 200).json(parsed);
+      } catch (parseErr) {
+        res.status(502).json({ error: 'Invalid JSON response from DO Sports API' });
+      }
+    });
+  }).on('error', (err) => {
+    console.error('DO Sports API proxy error:', err);
+    res.status(502).json({ error: 'Failed to fetch DO Sports website data' });
+  });
+});
+
 // 404 handler
 app.use((req, res) => {
   res.status(404).json({ 
